@@ -1,0 +1,16 @@
+### `.gitignore`
+
+For this project, select:
+
+```text
+Python
+```
+
+Since the repository contains multiple Jupyter Notebook (`.ipynb`) files, the **Python** `.gitignore` template is the most appropriate choice. It will automatically ignore unnecessary files such as:
+
+- `__pycache__/`
+- `.ipynb_checkpoints/`
+- Virtual environment folders
+- Compiled Python files (`*.pyc`)
+
+This keeps your GitHub repository clean and professional by tracking only the files that are important for the project.
