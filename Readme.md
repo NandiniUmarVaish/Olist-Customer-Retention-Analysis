@@ -285,8 +285,6 @@ Through this project, I gained hands-on experience in:
 
 Aspiring Data Analyst | Python | SQL | Power BI | Data Visualization
 
-GitHub: *https://github.com/NandiniUmarVaish*
-
 LinkedIn: *https://www.linkedin.com/in/nandini-umarvaish-192047320/*
 
 ---
